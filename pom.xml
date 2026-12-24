@@ -159,7 +159,7 @@
             cannot be unpinned: io.quarkiverse.mcp is not managed by the Quarkus platform
             BOM, so there is no version to inherit.
         -->
-        <quarkus.platform.version>3.40.1.2</quarkus.platform.version>
+        <quarkus.platform.version>3.40.2.1</quarkus.platform.version>
         <!--
             Kept although no module in this build uses Lombok any more.
 
